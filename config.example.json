@@ -1,0 +1,17 @@
+{
+  "api": {
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "sk-your-key-here",
+    "model": "gpt-4o-mini"
+  },
+  "pet": {
+    "size": 160,
+    "walk": true,
+    "auto_switch": true,
+    "flip_when_left": true,
+    "speak_min_minutes": 15,
+    "speak_max_minutes": 40,
+    "gif_dir": "gallery"
+  },
+  "persona": "留空则使用内置人设。在这里自定义它的性格和说话风格,例如:你是一只傲娇的像素螃蟹,称呼用户为打工人,说话毒舌但暖心。只输出一句话,不超过 18 个字。"
+}

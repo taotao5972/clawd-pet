@@ -1,0 +1,11 @@
+# 个人配置与记忆(含 API key / 私人信息)
+config.json
+memory.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
